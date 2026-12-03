@@ -3,3 +3,4 @@
 - [3] test: add CountDownLatch concurrency test for ledger balances
 - [4] feat: introduce structured logging interceptor for HTTP requests
 - [5] refactor: decouple JWT verification into dedicated security filter
+- [6] docs: expand OpenAPI response schema annotations
