@@ -1,2 +1,3 @@
 - [1] perf: optimize composite index for user transaction lookups
 - [2] sec: implement AES-256-GCM encryption helper for sensitive tokens
+- [3] test: add CountDownLatch concurrency test for ledger balances
