@@ -2,3 +2,4 @@
 - [2] sec: implement AES-256-GCM encryption helper for sensitive tokens
 - [3] test: add CountDownLatch concurrency test for ledger balances
 - [4] feat: introduce structured logging interceptor for HTTP requests
+- [5] refactor: decouple JWT verification into dedicated security filter
