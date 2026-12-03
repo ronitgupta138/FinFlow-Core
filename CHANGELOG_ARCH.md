@@ -4,3 +4,4 @@
 - [4] feat: introduce structured logging interceptor for HTTP requests
 - [5] refactor: decouple JWT verification into dedicated security filter
 - [6] docs: expand OpenAPI response schema annotations
+- [7] ci: optimize multi-stage Dockerfile build caching layers
