@@ -1,0 +1,1 @@
+- [1] perf: optimize composite index for user transaction lookups
