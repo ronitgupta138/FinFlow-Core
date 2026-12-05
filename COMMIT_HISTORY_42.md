@@ -2,3 +2,4 @@
 - feat(tx): custom JPQL financial aggregation
 - feat(sched): automated market data ingestion
 - test(repo): DataJpaTest suite
+- feat(docker): multi-stage container build
