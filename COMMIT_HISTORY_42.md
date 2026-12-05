@@ -1,0 +1,1 @@
+- feat(auth): Spring Security 6 stateless JWT
