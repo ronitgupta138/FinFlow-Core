@@ -3,3 +3,4 @@
 - feat(sched): automated market data ingestion
 - test(repo): DataJpaTest suite
 - feat(docker): multi-stage container build
+- security(audit): dependency hardening
