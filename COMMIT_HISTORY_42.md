@@ -1,2 +1,3 @@
 - feat(auth): Spring Security 6 stateless JWT
 - feat(tx): custom JPQL financial aggregation
+- feat(sched): automated market data ingestion
