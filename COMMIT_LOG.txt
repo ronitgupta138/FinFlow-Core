@@ -11,3 +11,4 @@
 - refactor(config): migrate security configuration to Spring Security 6 Lambda DSL
 - test(chaos): add network partition and packet replay recovery unit tests
 - chore(docker): optimize multi-stage Alpine JRE 17 container build layers
+- feat(market): add scheduled background exchange rate polling service
