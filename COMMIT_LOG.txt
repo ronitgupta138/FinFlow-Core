@@ -5,3 +5,4 @@
 - refactor(auth): tighten JwtAuthenticationFilter claim validation rules
 - fix(ledger): handle duplicate ciphertext digest insertion gracefully
 - chore(maven): optimize HikariCP pool configurations for production load
+- test(security): add integration tests for multi-tenant data isolation
