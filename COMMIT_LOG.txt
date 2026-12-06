@@ -7,3 +7,4 @@
 - chore(maven): optimize HikariCP pool configurations for production load
 - test(security): add integration tests for multi-tenant data isolation
 - feat(analytics): add custom JPQL monthly spending aggregation query
+- docs(api): update OpenAPI 3 Swagger annotations across 16 REST endpoints
