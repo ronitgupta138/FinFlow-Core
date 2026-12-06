@@ -4,3 +4,4 @@
 - docs(upi): add store-and-forward BLE mesh protocol architecture spec
 - refactor(auth): tighten JwtAuthenticationFilter claim validation rules
 - fix(ledger): handle duplicate ciphertext digest insertion gracefully
+- chore(maven): optimize HikariCP pool configurations for production load
