@@ -1,2 +1,3 @@
 - feat(mesh): add AES-256-GCM + RSA-OAEP hybrid encryption validator
 - test(mesh): add 30-thread thundering herd race test for offline UPI packets
+- perf(db): add B-Tree index on transaction ledger user_id and timestamp
