@@ -10,3 +10,4 @@
 - docs(api): update OpenAPI 3 Swagger annotations across 16 REST endpoints
 - refactor(config): migrate security configuration to Spring Security 6 Lambda DSL
 - test(chaos): add network partition and packet replay recovery unit tests
+- chore(docker): optimize multi-stage Alpine JRE 17 container build layers
