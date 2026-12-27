@@ -151,6 +151,26 @@ curl -X POST http://localhost:8080/api/v1/mesh/simulate \
 
 ---
 
+## ⚡ Local Load-Test Benchmarks
+
+Measured locally on Spring Boot 3.3.5 (Java 21, in-memory H2) using [`scripts/load_test.py`](scripts/load_test.py) (zero external dependencies) after warmup:
+
+| Endpoint | Requests | Concurrency | Throughput | p50 | p95 | Error Rate |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| `GET /api/health` | 500 | 25 | **955.3 req/s** | 9.81 ms | 26.98 ms | **0.0%** |
+| `GET /api/v1/mesh/public-key` | 500 | 25 | **894.4 req/s** | 9.36 ms | 37.15 ms | **0.0%** |
+| `POST /api/v1/mesh/simulate` | 50 | 5 | **6.3 req/s** | 667.51 ms | 1617.19 ms | **0.0%** |
+
+Reproduce against a local instance:
+
+```bash
+python3 scripts/load_test.py --url http://localhost:8080/api/health -n 500 -c 25
+python3 scripts/load_test.py --url http://localhost:8080/api/v1/mesh/public-key -n 500 -c 25
+python3 scripts/load_test.py --url http://localhost:8080/api/v1/mesh/simulate -X POST -n 50 -c 5 \
+  --body '{"senderEmail":"alice@mesh.internal","recipientEmail":"bob@mesh.internal","amount":150.00,"relayCount":3,"note":"Bench"}'
+```
+
+---
+
 ## 📜 License
 This project is open-source under the [MIT License](LICENSE).
-Sample placeholder added
