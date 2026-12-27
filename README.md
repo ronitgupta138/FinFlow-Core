@@ -17,14 +17,14 @@ https://github.com/user-attachments/assets/4fe43f4a-f88e-4a4b-b6b2-f1dc5e652a58
 ### **FinFlow Core — Production-Grade Banking & Financial Aggregation REST Platform**
 #### *With Offline UPI Mesh Payment Settlement Engine*
 
-[![GitHub Stars](https://img.shields.io/github/stars/ronitgupta138/FinFlow-Core?style=flat-square&logo=github&color=0891b2)](https://github.com/ronitgupta138/FinFlow-Core/stargazers)
-[![Java](https://img.shields.io/badge/Java-17-0891b2?style=flat-square&logo=openjdk&logoColor=white)](https://openjdk.org/)
-[![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.3.5-0891b2?style=flat-square&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
-[![Spring Security](https://img.shields.io/badge/Spring_Security-JWT-0891b2?style=flat-square&logo=springsecurity&logoColor=white)](https://spring.io/projects/spring-security)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-0891b2?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![Docker](https://img.shields.io/badge/Docker-Multi--Stage-0891b2?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
-[![CI](https://img.shields.io/badge/CI-GitHub_Actions-0891b2?style=flat-square&logo=githubactions&logoColor=white)](https://github.com/ronitgupta138/finflow-core/actions)
-[![Live API](https://img.shields.io/badge/Live_API-Online_200_OK-10b981?style=flat-square&logo=render&logoColor=white)](https://finflow-core.onrender.com)
+![Java 17 / 21](docs/badges/java.svg)
+![Spring Boot 3.3.5](docs/badges/spring-boot.svg)
+![Spring Security JWT](docs/badges/security.svg)
+![PostgreSQL 16](docs/badges/postgres.svg)
+![Docker Multi-Stage](docs/badges/docker.svg)
+[![CI](docs/badges/ci.svg)](https://github.com/ronitgupta138/FinFlow-Core/actions)
+[![Live API](docs/badges/live.svg)](https://finflow-core.onrender.com)
+[![MIT License](docs/badges/license.svg)](LICENSE)
 [![XERJ Corpus Hub](https://hub.xerj.org/contributors/ronitgupta138/badge.svg)](https://hub.xerj.org/contributors/ronitgupta138)
 
 </div>
